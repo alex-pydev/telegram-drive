@@ -1,0 +1,10 @@
+.env
+state/
+.venv/
+chunks/
+bot-api-data/
+__pycache__/
+*.py[cod]
+*.session*
+*.sqlite*
+*.log

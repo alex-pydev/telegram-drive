@@ -1,0 +1,18 @@
+[Unit]
+Description=Telegram cloud backup sync (Telethon)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/srv/telegram-backup
+EnvironmentFile=/srv/telegram-backup/.env
+ExecStart=/srv/telegram-backup/.venv/bin/python /srv/telegram-backup/upload.py run
+Restart=on-failure
+RestartSec=5min
+TimeoutStartSec=infinity
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
