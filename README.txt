@@ -1,8 +1,7 @@
 Telegram channel cloud backup (Telethon)
 ========================================
 
-The uploader uses a Telegram USER account through Telethon/MTProto. It does not
-use BOT_TOKEN, the Telegram Bot API server, Docker, or docker compose.
+The uploader uses a Telegram USER account through Telethon/MTProto.
 
 Required values in /srv/telegram-backup/.env:
   TELEGRAM_API_ID=...       Telegram application API ID
